@@ -5,7 +5,7 @@
 
 <p align="left"> <a href="https://twitter.com/victor_torresm" target="blank"><img src="https://img.shields.io/twitter/follow/victor_torresm?logo=twitter&style=for-the-badge" alt="victor_torresm" /></a> </p>
 
-- 🔭 I’m currently working on Apuesta Total [Mejoras Release](https://github.com/vtorresm/css-inspector-pro)
+- 🔭 I’m currently working on Apuesta Total [CSS Inspector Pro](https://github.com/vtorresm/css-inspector-pro)
 
 - 🌱 I’m currently learning **NestJs, NextJs, .Net Core**
 
